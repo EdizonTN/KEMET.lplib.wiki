@@ -1,4 +1,4 @@
-# Welcome to the KEMET.lplib wiki!
+# Welcome to the wiki!
 
 
 ## How to add library to LibrePCB:
@@ -8,10 +8,11 @@
 
 3. Click "Add a new library"
 4. Select "Download manually tab" 
-5. Paste URL to ZIP file address: https://github.com/EdizonTN/KEMET.lplib/archive/master.zip
+5. Paste URL to [ZIP file address](../archive/refs/heads/master.zip)
 6. Click to "Download Library"
 
-That's all folks...
+... or you can see in the [video](https://youtu.be/sAKdfA6fqRc)
 
+That's all folks...
 
 Feel free to [add a comment, bug alert or enhancement idea](../issues)
